@@ -1,6 +1,6 @@
 # Hi there, I am Kshitij Pratap Katiyar 👋
 
-**B.Tech. Computer Science and Engineering | Lovely Professional University**
+**B.Tech Computer Science and Engineering | Lovely Professional University**
 
 ![Visitor Count](https://profile-counter.glitch.me/kshitij-debug-ops/count.svg)
 
@@ -34,5 +34,5 @@ I am currently a third-semester CSE student with a strong focus on the Data Scie
 *   **Academic Research:** Explored advanced scientific concepts including Laser TV technology and the physics of zero-gravity experiences.
 
 ## 🏆 Achievements & Involvement
-*   **Hackathon Participant:** Competed in the CodeCarvan 3.0 24-hour campus hackathon.
+*   **Hackathon Participant:** Competed in the Code Carvan 3.0 24-hour campus hackathon.
 *   **Event Engagement:** Attended the Inspire'25 technical guest lecture for flood relief support.
