@@ -2,7 +2,13 @@
 
 **B.Tech. Computer Science and Engineering | Lovely Professional University**
 
+![Visitor Count](https://profile-counter.glitch.me/kshitij-debug-ops/count.svg)
+
 I am currently a third-semester CSE student with a strong focus on the Data Science domain. I enjoy building end-to-end analytical pipelines, exploring hardware-software integrations, and participating in competitive tech events.
+
+## 🌐 Connect with me
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kshitij-pratap-katiyar-899460403)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kshitijpratapkatiyar@gmail.com)
 
 ## 🚀 Technical Skills
 
@@ -18,6 +24,10 @@ I am currently a third-semester CSE student with a strong focus on the Data Scie
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 
+## 📊 GitHub Analytics
+![Kshitij's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kshitij-debug-ops&show_icons=true&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kshitij-debug-ops&layout=compact&theme=transparent)
+
 ## 🔭 Featured Projects & Research
 *   **Customer Churn Prediction:** Built a machine learning pipeline using NumPy 2D arrays and Random Forest to predict customer retention and generate risk segments.
 *   **IoT Smart Door Lock System:** Engineered a hardware-integrated security system.
@@ -26,7 +36,3 @@ I am currently a third-semester CSE student with a strong focus on the Data Scie
 ## 🏆 Achievements & Involvement
 *   **Hackathon Participant:** Competed in the CodeCarvan 3.0 24-hour campus hackathon.
 *   **Event Engagement:** Attended the Inspire'25 technical guest lecture for flood relief support.
-
-## 📫 Let's Connect
-*   **Currently learning:** Advanced Data Science methodologies.
-*   **Ask me about:** Basic Data preprocessing, 2D array matrix operations, or IoT logic.
