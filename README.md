@@ -5,9 +5,18 @@
 I am currently a third-semester CSE student with a strong focus on the Data Science domain. I enjoy building end-to-end analytical pipelines, exploring hardware-software integrations, and participating in competitive tech events.
 
 ## 🚀 Technical Skills
-*   **Languages:** C, Java, Python, SQL
-*   **Domains:** Data Science, IoT Development, Requirement Analysis
-*   **Tools:** Pandas, NumPy, Scikit-learn, Jupyter
+
+### Languages
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Libraries & Tools
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ## 🔭 Featured Projects & Research
 *   **Customer Churn Prediction:** Built a machine learning pipeline using NumPy 2D arrays and Random Forest to predict customer retention and generate risk segments.
@@ -19,5 +28,5 @@ I am currently a third-semester CSE student with a strong focus on the Data Scie
 *   **Event Engagement:** Attended the Inspire'25 technical guest lecture for flood relief support.
 
 ## 📫 Let's Connect
-*   **Currently learning:** Advanced Data Science methodologies and Python frameworks.
-*   **Ask me about:** Basic Data preprocessing, 2D array matrix operations, or fundamental IoT logic.
+*   **Currently learning:** Advanced Data Science methodologies.
+*   **Ask me about:** Basic Data preprocessing, 2D array matrix operations, or IoT logic.
